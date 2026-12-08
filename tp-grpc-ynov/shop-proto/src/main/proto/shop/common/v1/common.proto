@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package shop.common.v1;
+
+option java_multiple_files = true;
+option java_package = "fr.ynov.shop.proto.common.v1";
+
+// Categorie d'un produit.
+enum Category {
+  CATEGORY_UNSPECIFIED = 0;   // valeur par defaut : "aucune categorie" (ex. pas de filtre)
+  CATEGORY_BOOK = 1;
+  CATEGORY_ELECTRONICS = 2;
+  CATEGORY_CLOTHING = 3;
+}
+
+// Montant en unites mineures (centimes) : aucun flottant.
+// Exemple : 32,90 EUR -> currency_code = "EUR", amount_minor = 3290.
+message Money {
+  string currency_code = 1;
+  int64 amount_minor = 2;
+}

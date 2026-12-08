@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+recette-log.txt
+mvn-verify.log
+logs-services/
